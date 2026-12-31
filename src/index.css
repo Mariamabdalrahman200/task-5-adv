@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme{
+  --spacing : 1px;
+  
+  --font-inter: "Inter", sans-serif;
+  --color-light-bg: #ffffff;
+  --color-light-text: #1a1a1a;
+  --color-light-gray: #667085;
+
+
+  --color-bg-dark:#090D1F;
+  --color-dark-text: #ffffff;
+  --color-dark-gray: #C0C5D0;
+  --color-purple: #6941c6;
+
+
+  
+}
